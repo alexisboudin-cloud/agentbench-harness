@@ -4,7 +4,7 @@ Test harness of the AgentBench project (AI Lab, fictitious demo). Runs the 12 be
 
 ```bash
 uv sync
-bench run --dry-run --platform nimbus --scenario S02
+bench run --dry-run --platform langdock --scenario S02
 pytest
 ```
 
